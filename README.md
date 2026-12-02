@@ -44,15 +44,12 @@ Register the provider in `android/app/src/main/AndroidManifest.xml` inside the `
 </receiver>
 ```
 
-Ensure your Android package/namespace is `com.example.weekly_budget_tracker`, or change the Kotlin package and manifest registration to match your generated app.
-
 The HomeWidget plugin stores widget values in `HomeWidgetPreferences`. If your installed plugin version uses a different preference-file name, align the Kotlin widget provider with the plugin version's documented Android storage name.
 
 ## Notifications
 On Android 13+, notifications require runtime permission. If notifications do not appear, ensure the app has notification permission enabled in Android settings. Depending on the target SDK and plugin version, you may need to add `POST_NOTIFICATIONS` to the manifest and request it at runtime.
 
 ## Notes / next improvements
-- This is a starter source project, not a prebuilt APK. Build the APK on your machine with `flutter build apk --debug`.
-- The widget Add/Deduct buttons open the app's transaction workflow so changes are confirmed and recorded in history rather than changing the balance silently.
-- Current-week totals reset on Monday; the transaction list is retained so earlier transactions remain saved, though this starter UI displays only current-week entries.
-- Before using this for important financial records, test weekly rollover, notification permission, and widget refresh behavior on your specific Android version.
+- This is a starter source project, not a prebuilt APK.
+- The widget Add/Deduct buttons open the app's transaction workflow so changes are confirmed and recorded in history than changing the balance silently.
+- Current-week totals reset on Monday; the transaction list is retained so earlier transactions remain saved, though this displays only current-week entries.
